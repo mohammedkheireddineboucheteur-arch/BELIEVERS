@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>BELIEVERS</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:30px 15px;background:#171717;border-bottom:1px solid #b99a51}
+.logo{font-size:35px;font-weight:bold;color:#d8b765;letter-spacing:3px}
+.sub{color:#aaa;font-size:12px;letter-spacing:2px}
+nav{display:flex;justify-content:space-around;background:#202020;padding:15px 4px}
+nav button{background:none;border:0;color:#d8b765;font-size:13px}
+main{padding:20px;max-width:650px;margin:auto}
+.hero{padding:35px 20px;text-align:center;border:1px solid #8c7138;border-radius:15px;background:linear-gradient(140deg,#292319,#111)}
+h1{color:#e0c477;font-size:27px}
+p{color:#ccc;line-height:1.8}
+.card{background:#1c1c1c;padding:18px;margin:15px 0;border-radius:12px;border:1px solid #333}
+.card h3{color:#d8b765}
+select{background:#252525;color:white;padding:9px;border:1px solid #b99a51;border-radius:8px}
+footer{text-align:center;color:#888;padding:30px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">BELIEVERS</div>
+<div class="sub">INFORM • INSPIRE • CONNECT</div>
+</header>
+<nav>
+<button onclick="show('home')">الرئيسية</button>
+<button onclick="show('events')">الفعاليات</button>
+<button onclick="show('media')">الإعلام</button>
+<button onclick="show('members')">الأعضاء</button>
+</nav>
+<main id="content">
+<section class="hero">
+<h1>WELCOME TO BELIEVERS</h1>
+<p>منصة مجموعتنا الرسمية للتواصل والإبداع وتبادل الأفكار.</p>
+</section>
+<div class="card">
+<h3>من نحن؟</h3>
+<p>BELIEVERS مجتمع يجمع الأعضاء حول الرؤية والطموح والعمل المشترك.</p>
+</div>
+<div class="card">
+<h3>رؤيتنا</h3>
+<p>نؤمن بأن الأفكار تتحول إلى إنجازات عندما نعمل معاً.</p>
+</div>
+</main>
+<footer>© 2026 BELIEVERS — ALL RIGHTS RESERVED</footer>
+<script>
+const pages={
+home:'<section class="hero"><h1>BELIEVERS</h1><p>مرحباً بكم في منصتنا الرسمية.</p></section><div class="card"><h3>من نحن؟</h3><p>مجتمع يجمعنا الإيمان بالرؤية والعمل المشترك.</p></div>',
+events:'<div class="card"><h3>الفعاليات</h3><p>تابعوا المؤتمرات والورشات واللقاءات القادمة.</p></div>',
+media:'<div class="card"><h3>BELIEVE MEDIA</h3><p>التغطيات الإعلامية والصور والفيديوهات.</p></div>',
+members:'<div class="card"><h3>الأعضاء</h3><p>فضاء مجتمع BELIEVERS.</p></div>'
+};
+function show(page){document.getElementById('content').innerHTML=pages[page]||pages.home}
+</script>
+</body>
+</html>
